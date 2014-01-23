@@ -23,7 +23,7 @@ TODO: Lavender is currently restricted to [Pustefix Applications](http://pustefi
 
 ## Setup
 
-* Add the Servlet Filter to your web.xml:
+Add the Servlet Filter to your web.xml:
 
 
       <filter>
