@@ -1,1 +1,3 @@
-Welcome to the lavender wiki!
+# Lavender
+
+is a content delivery system to server static resources.
