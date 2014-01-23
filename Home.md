@@ -1,6 +1,6 @@
 # Lavender
 
-is a content delivery system to server static resources.
+is a tool set for static resources. With lavender, you can move static resources from Java Web Application from the war file or svn to content delivery servers
 
 It provides:
 * a publishing tool to upload resources to your content delivery servers
