@@ -20,3 +20,21 @@ You start using lavender:
 Finally, you can shrink your war files by not packaging resources into it; the publisher can pick resources from svn instead of the war file.
 
 TODO: Lavender is currently restricted to [Pustefix Applications](http://pustefix-framework.org).
+
+      <filter>
+        <filter-name>Lavender</filter-name>
+        <filter-class>net.oneandone.lavender.filter.Lavender</filter-class>
+      </filter>
+      <filter-mapping>
+        <filter-name>Lavender</filter-name>
+        <url-pattern>/*</url-pattern>
+      </filter-mapping>
+
+
+## Setup
+
+* Add the Servlet Filter to your web.xml:
+
+
+
+
