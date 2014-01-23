@@ -1,10 +1,10 @@
 # Lavender
 
-Lavender is a tool set for static resources. You can serve static resources packaged into your Java Web Applications via dedicated servers optimized for static resources delivery.
+Lavender is a tool set for static resources. You can serve static resources for your Java Web Applications via dedicated servers.
 
 Lavender has two components:
-* the publisher to upload resources to your content delivery servers
-* the servlet filter to rewrite resource references
+* the _publisher_ to upload resources to your content delivery servers
+* the _servlet filter_ to rewrite resource references
 
 The typical scenario is this:
 
@@ -19,4 +19,4 @@ You start using lavender:
 
 Finally, you can shrink your war files by not packaging resources, the publisher can pick resources from svn instead of the war file.
 
-TODO: Lavender is currently restricted to Pustefix Applications.
+TODO: Lavender is currently restricted to [Pustefix Applications](http://pustefix-framework.org).
