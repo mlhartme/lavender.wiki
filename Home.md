@@ -23,8 +23,15 @@ TODO: Lavender is currently restricted to [Pustefix Applications](http://pustefi
 
 ## Setup
 
-Add the Servlet Filter to your web.xml:
+Add Lavender to your pom.xml:
 
+     <dependency>
+       <groupId>net.oneandone</groupId>
+       <artifactId>lavender</artifactId>
+       <version>2.0.1</version>
+     </dependency>
+
+Add the Servlet Filter to your web.xml:
 
       <filter>
         <filter-name>Lavender</filter-name>
@@ -35,7 +42,7 @@ Add the Servlet Filter to your web.xml:
         <url-pattern>/*</url-pattern>
       </filter-mapping>
 
-
+Optionally, you can configure logging for the category `net.oneandone.lavender`
 
 
 
