@@ -42,7 +42,9 @@ Add the Servlet Filter to your web.xml:
         <url-pattern>/*</url-pattern>
       </filter-mapping>
 
-Optionally, you can configure logging for the category `net.oneandone.lavender`
+Add WEB-INF/lavender.properties.
+
+Optionally, you can configure logging for the category `net.oneandone.lavender`.
 
 
 
