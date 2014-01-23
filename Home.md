@@ -21,6 +21,11 @@ Finally, you can shrink your war files by not packaging resources into it; the p
 
 TODO: Lavender is currently restricted to [Pustefix Applications](http://pustefix-framework.org).
 
+## Setup
+
+* Add the Servlet Filter to your web.xml:
+
+
       <filter>
         <filter-name>Lavender</filter-name>
         <filter-class>net.oneandone.lavender.filter.Lavender</filter-class>
@@ -31,9 +36,6 @@ TODO: Lavender is currently restricted to [Pustefix Applications](http://pustefi
       </filter-mapping>
 
 
-## Setup
-
-* Add the Servlet Filter to your web.xml:
 
 
 
