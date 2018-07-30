@@ -19,8 +19,6 @@ You start using lavender:
 
 Finally, you can shrink your war files by not packaging resources into it; the publisher can pick resources from svn instead of the war file.
 
-TODO: Lavender is currently restricted to [Pustefix Applications](http://pustefix-framework.org).
-
 ## Setup
 
 Add Lavender to your `pom.xml`:
@@ -28,7 +26,7 @@ Add Lavender to your `pom.xml`:
      <dependency>
        <groupId>net.oneandone</groupId>
        <artifactId>lavender</artifactId>
-       <version>2.0.1</version>
+       <version>2.6.3</version>
      </dependency>
 
 Add the Servlet Filter to your `web.xml`:
