@@ -19,6 +19,8 @@ You start using lavender:
 
 Finally, you can shrink your war files by not packaging resources into it; the publisher can pick resources from svn instead of the war file.
 
+TODO: currently, lavender supports Pustefix Applications only.
+
 ## Setup
 
 Add Lavender to your `pom.xml`:
