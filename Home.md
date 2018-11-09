@@ -28,7 +28,7 @@ Add Lavender to your `pom.xml`:
      <dependency>
        <groupId>net.oneandone</groupId>
        <artifactId>lavender</artifactId>
-       <version>2.6.3</version>
+       <version>2.7.0</version>
      </dependency>
 
 Add the Servlet Filter to your `web.xml`:
@@ -46,13 +46,13 @@ Add module `WEB-INF/lavender.properties`.
 
 Optionally, you can configure logging for the category `net.oneandone.lavender`.
 
-## lavender.properties
+## Properties
 
-There are two types of `lavender.properties`. One is the system lavender.properties. and the other is the module lavender.properties.
+There are two types of property file in Lavender - host.properties and lavender.properties.
 
-### Module Lavender Properties
+### Lavender Properties
 
-The module `lavender.properties` file is located in war or jar files and defines external resource paths for resources, typically subversion repositories. Lavender scans the war with its jar for module `lavender.properties` files and extracts files from the war/jar and optional from external resource paths to publish the files on the target cluster.
+The `lavender.properties` file is located in war or jar files and defines external resource paths for resources, typically subversion repositories. Lavender scans the war with its jar for module `lavender.properties` files and extracts files from the war/jar and optional from external resource paths to publish the files on the target cluster.
 
 An example module `lavender.properties` file looks like this
 
@@ -69,14 +69,10 @@ An example module `lavender.properties` file looks like this
 
 For war files the module `lavender.properties` file is located in `WEB-INF/lavender.properties`, for jar files it is located in `META-INF/lavender.properties`.
 
-### System Lavender Properties
+### Host Properties
 
-The system `lavender.properties` defines (subversion) lookup address for the cluster network and subversion credentials of module lavender definitions. The `net.xml` defines several clusters to publish the resources to.
+Lavender's `host.properties` defines the network- and secrets configuration to use. 
 
-    ## System lavender.properties file
-    # SVN base path for lavendar's net.xml. Lavender will lookup cluster definitions
-    # in http://localhost:7190/svn/net.xml
-    svn=svn:http://localhost:7190/svn
-    # SVN credentials for subversion to extract files from module's subversion definitions
-    svn.username=
-    svn.password=
+    ## host.properties file
+    network=svn:https://svn.1and1.org/svn/sales/tools/lavender/config/network.xml
+    secrets=~/.fault/com.oneandone.sales:shop-wars/lavender.secrets
