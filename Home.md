@@ -76,3 +76,5 @@ Lavender's `host.properties` defines the network- and secrets configuration to u
     ## host.properties file
     network=svn:https://svn.1and1.org/svn/sales/tools/lavender/config/network.xml
     secrets=~/.fault/com.oneandone.sales:shop-wars/lavender.secrets
+
+Bitbucket access uses ssh with username/password.
