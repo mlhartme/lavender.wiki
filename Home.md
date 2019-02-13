@@ -77,4 +77,8 @@ Lavender's `host.properties` defines the network- and secrets configuration to u
     network=svn:https://svn.1and1.org/svn/sales/tools/lavender/config/network.xml
     secrets=~/.fault/com.oneandone.sales:shop-wars/lavender.secrets
 
-Bitbucket access uses ssh with username/password.
+Bitbucket access uses ssh with username/password. You define a repository like this:
+
+  myrepo=git:ssh://git@bitbucket.your-company.com/yourproject/
+  myrepo.username=foo
+  myrepo.password=bar
