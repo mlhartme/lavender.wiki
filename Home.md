@@ -79,6 +79,6 @@ Lavender's `host.properties` defines the network- and secrets configuration to u
 
 Bitbucket access uses ssh with username/password. You define a repository like this:
 
-  myrepo=git:ssh://git@bitbucket.your-company.com/yourproject/
-  myrepo.username=foo
-  myrepo.password=bar
+    myrepo=git:ssh://git@bitbucket.your-company.com/yourproject/
+    myrepo.username=foo
+    myrepo.password=bar
